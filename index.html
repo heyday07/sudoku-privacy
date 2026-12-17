@@ -108,7 +108,7 @@
       background: #2563eb;
       color: #fff;
     }
-    .section-en, .section-ja, .section-es, .section-zhhans, .section-zhhant { display: none; }
+    .section-en, .section-ja, .section-es, .section-fr, .section-de, .section-ptbr, .section-th, .section-zhhans, .section-zhhant { display: none; }
     footer {
       margin-top: 40px;
       padding-top: 20px;
@@ -128,6 +128,10 @@
       <button id="btn-en" onclick="toggleLang('en')">English</button>
       <button id="btn-ja" onclick="toggleLang('ja')">日本語</button>
       <button id="btn-es" onclick="toggleLang('es')">Español</button>
+      <button id="btn-fr" onclick="toggleLang('fr')">Français</button>
+      <button id="btn-de" onclick="toggleLang('de')">Deutsch</button>
+      <button id="btn-ptbr" onclick="toggleLang('ptbr')">Português</button>
+      <button id="btn-th" onclick="toggleLang('th')">ไทย</button>
       <button id="btn-zhhans" onclick="toggleLang('zhhans')">简体中文</button>
       <button id="btn-zhhant" onclick="toggleLang('zhhant')">繁體中文</button>
     </div>
@@ -551,6 +555,418 @@
       </div>
     </div>
 
+    <!-- ==================== Français ==================== -->
+    <div id="section-fr" class="section-fr">
+      <h1>Politique de confidentialité</h1>
+      <p class="subtitle">Daily Sudoku (Sudoku du jour) | Date d’entrée en vigueur&nbsp;: 17 décembre 2026 | Version 1.3 (sauvegarde de l’appareil et réinitialisation des records expliquées)</p>
+
+      <p>RedMoon Studio («&nbsp;la Société&nbsp;», «&nbsp;nous&nbsp;») exploite l’application mobile Daily Sudoku. La présente Politique de confidentialité explique comment les informations sont traitées lorsque vous utilisez notre application.</p>
+
+      <div class="info-box">
+        <strong>En une phrase&nbsp;:</strong> Daily Sudoku ne demande aucun compte et nous ne collectons pas directement de données personnelles. Toutefois, pour proposer l’application gratuitement, nous utilisons <strong>Google AdMob (publicité)</strong>, <strong>Firebase Crashlytics (diagnostic des plantages)</strong> et <strong>Firebase Analytics (statistiques d’utilisation anonymes)</strong>, qui peuvent collecter des identifiants publicitaires et des informations sur l’appareil, les diagnostics et l’utilisation. Vos données de jeu et vos réglages sont stockés uniquement sur votre appareil.
+      </div>
+
+      <h2>1. Informations collectées</h2>
+
+      <h3>1.1 Informations que nous ne collectons PAS directement</h3>
+      <ul>
+        <li>Identifiants personnels comme le nom, l’adresse e-mail, le numéro de téléphone ou la date de naissance</li>
+        <li>Données de localisation (GPS)</li>
+        <li>Contacts, historique des appels, photos et médias</li>
+      </ul>
+
+      <h3>1.2 Données stockées uniquement sur votre appareil (jamais transmises par nous)</h3>
+      <table>
+        <thead><tr><th>Type de données</th><th>Finalité</th><th>Stockage</th></tr></thead>
+        <tbody>
+          <tr><td>Statistiques de jeu (grilles terminées, temps, séries)</td><td>Afficher votre historique de jeu</td><td>Stockage de l’application sur l’appareil</td></tr>
+          <tr><td>Partie en cours</td><td>Reprendre la partie</td><td>Stockage de l’application sur l’appareil</td></tr>
+          <tr><td>Solde d’indices, succès</td><td>Progression dans le jeu</td><td>Stockage de l’application sur l’appareil</td></tr>
+          <tr><td>Réglages (thème, langue, retour haptique, taille du texte)</td><td>Configuration de l’application</td><td>Stockage de l’application sur l’appareil</td></tr>
+        </tbody>
+      </table>
+
+      <h3>1.3 Informations collectées par des SDK tiers</h3>
+      <table>
+        <thead><tr><th>Service</th><th>Données collectées</th><th>Finalité</th></tr></thead>
+        <tbody>
+          <tr><td>Google AdMob</td><td>Identifiant publicitaire (AAID / IDFA), adresse IP, informations sur l’appareil, données d’interaction avec les publicités</td><td>Diffusion et mesure des publicités</td></tr>
+          <tr><td>Firebase Crashlytics (Google)</td><td>Journaux de plantage, traces de pile, état de l’appareil, version de l’application, identifiant d’installation anonyme</td><td>Amélioration de la stabilité de l’application</td></tr>
+          <tr><td>Firebase Analytics (Google)</td><td>Événements d’utilisation de l’application (écrans consultés, progression dans le jeu, etc.), informations sur l’appareil, identifiants anonymes</td><td>Statistiques d’utilisation et amélioration du service</td></tr>
+        </tbody>
+      </table>
+
+      <h2>2. Autorisations de l’application</h2>
+      <table>
+        <thead><tr><th>Autorisation</th><th>Finalité</th></tr></thead>
+        <tbody>
+          <tr><td>Internet (INTERNET)</td><td>Charger les publicités, envoyer les rapports de plantage</td></tr>
+          <tr><td>État du réseau (ACCESS_NETWORK_STATE)</td><td>Vérifier la connexion pour les publicités</td></tr>
+          <tr><td>Identifiant publicitaire (com.google.android.gms.permission.AD_ID)</td><td>Accéder à l’identifiant publicitaire (publicités personnalisées)</td></tr>
+          <tr><td>Notifications (autorisation de notification iOS / Android POST_NOTIFICATIONS)</td><td>Rappels quotidiens (programmés sur l’appareil&nbsp;; rien n’est envoyé à nos serveurs)</td></tr>
+          <tr><td>Suivi des apps (iOS ATT)</td><td>Publicités personnalisées et mesure des publicités si vous autorisez le suivi (utilise l’identifiant publicitaire)</td></tr>
+        </tbody>
+      </table>
+
+      <h2>3. Utilisation des informations</h2>
+      <ol>
+        <li><strong>Fonctions du jeu&nbsp;:</strong> grilles de sudoku, statistiques, défis du jour</li>
+        <li><strong>Service gratuit&nbsp;:</strong> diffusion de publicités (bannière / interstitielle / avec récompense)</li>
+        <li><strong>Stabilité&nbsp;:</strong> analyse des diagnostics de plantages et d’erreurs</li>
+        <li><strong>Vos statistiques&nbsp;:</strong> visualisation de votre propre progression et de vos résultats</li>
+      </ol>
+
+      <h2>4. Services tiers et partage</h2>
+      <p>Nous ne vendons pas vos données personnelles et ne les partageons pas avec des tiers à des fins de marketing. L’application utilise les services tiers suivants&nbsp;; leur traitement des données est régi par leurs propres politiques.</p>
+      <ul>
+        <li>Google AdMob — <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></li>
+        <li>Google Ads (gérer la personnalisation) — <a href="https://policies.google.com/technologies/ads" target="_blank">policies.google.com/technologies/ads</a></li>
+        <li>Firebase Crashlytics · Analytics — <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></li>
+      </ul>
+
+      <h2>5. Publicité et consentement (RGPD/UMP)</h2>
+      <ul>
+        <li>Dans l’Espace économique européen (EEE), au Royaume-Uni et en Suisse, un formulaire de consentement Google UMP (User Messaging Platform) s’affiche au premier lancement&nbsp;; vous pouvez y choisir de consentir aux publicités personnalisées ou non personnalisées.</li>
+        <li>Pour refuser les publicités personnalisées, activez «&nbsp;Désactiver la personnalisation des annonces&nbsp;» ou réinitialisez/supprimez votre identifiant publicitaire dans <strong>[Android] Paramètres de l’appareil &gt; Google &gt; Annonces / [iOS] Réglages &gt; Confidentialité et sécurité &gt; Suivi</strong>.</li>
+        <li>Sur iOS, il vous est demandé après le premier lancement si vous autorisez le suivi. Si vous l’autorisez, votre identifiant publicitaire (IDFA) est utilisé pour les publicités personnalisées et la mesure des publicités&nbsp;; si vous refusez, il n’est pas utilisé pour les publicités personnalisées. Vous pouvez modifier ce choix à tout moment dans Réglages &gt; Confidentialité et sécurité &gt; Suivi.</li>
+      </ul>
+
+      <h2>6. Conservation et suppression des données</h2>
+      <ul>
+        <li><strong>Données sur l’appareil&nbsp;:</strong> désinstaller l’application supprime les données de jeu et les réglages stockés sur votre appareil. Toutefois, si la sauvegarde de l’appareil est activée (sauvegarde du compte Google sur Android, sauvegarde iCloud ou sur ordinateur sur iOS), vos records de jeu, votre solde d’indices et vos réglages font partie de cette sauvegarde et peuvent être restaurés lorsque vous passez à un nouvel appareil ou réinstallez l’application. Cette sauvegarde est conservée dans votre compte par Google ou Apple&nbsp;; nous n’y avons pas accès, et vous pouvez la désactiver ou la supprimer dans les paramètres de votre appareil. Vous pouvez aussi effacer vos records de jeu avec «&nbsp;Réinitialiser les records&nbsp;» dans les paramètres de l’application.</li>
+        <li><strong>Données AdMob/Firebase (Crashlytics · Analytics)&nbsp;:</strong> traitées et conservées selon les règles de conservation des données de Google.</li>
+      </ul>
+
+      <h2>7. Confidentialité des enfants</h2>
+      <p>Cette application ne s’adresse pas principalement aux enfants de moins de 13 ans (ou 16 ans dans certaines régions) et contient de la publicité. Si des enfants utilisent l’application, l’accompagnement d’un parent est recommandé.</p>
+
+      <h2>8. Sécurité</h2>
+      <ul>
+        <li>Les données sur l’appareil sont conservées dans l’espace de stockage privé de l’application (inaccessible aux autres applications)</li>
+        <li>Les transmissions de données publicitaires et de plantage sont chiffrées en HTTPS</li>
+        <li>Nous ne stockons aucune donnée personnelle sur nos propres serveurs</li>
+      </ul>
+
+      <h2>9. Modifications de la présente politique</h2>
+      <p>Si la présente Politique change, les modifications seront annoncées sur cette page ou par une mise à jour de l’application. Les modifications importantes (par exemple l’ajout d’un nouveau SDK tiers) seront annoncées 7 jours avant leur entrée en vigueur.</p>
+
+      <h2>10. Nous contacter</h2>
+      <div class="contact-box">
+        <p><strong>Développeur&nbsp;:</strong> RedMoon Studio</p>
+        <p><strong>E-mail&nbsp;:</strong> teamstar13000@gmail.com</p>
+        <p><strong>Délai de réponse&nbsp;:</strong> sous 3 jours ouvrés</p>
+      </div>
+    </div>
+
+    <!-- ==================== Deutsch ==================== -->
+    <div id="section-de" class="section-de">
+      <h1>Datenschutzerklärung</h1>
+      <p class="subtitle">Daily Sudoku (Tages-Sudoku) | Gültig ab: 17. Dezember 2026 | Version 1.3 (Gerätesicherung und Zurücksetzen des Spielverlaufs erklärt)</p>
+
+      <p>RedMoon Studio („Unternehmen“, „wir“, „uns“) betreibt die mobile App Daily Sudoku. Diese Datenschutzerklärung erläutert, wie mit Informationen umgegangen wird, wenn du unsere App nutzt.</p>
+
+      <div class="info-box">
+        <strong>Kurz gesagt:</strong> Daily Sudoku braucht kein Konto, und wir erheben selbst keine personenbezogenen Daten. Um die App kostenlos anbieten zu können, nutzen wir jedoch <strong>Google AdMob (Werbung)</strong>, <strong>Firebase Crashlytics (Absturzdiagnose)</strong> und <strong>Firebase Analytics (anonyme Nutzungsstatistik)</strong>. Diese Dienste können Werbe-IDs sowie Geräte-, Diagnose- und Nutzungsdaten erfassen. Deine Spieldaten und Einstellungen werden nur auf deinem Gerät gespeichert.
+      </div>
+
+      <h2>1. Erfasste Informationen</h2>
+
+      <h3>1.1 Informationen, die wir NICHT selbst erheben</h3>
+      <ul>
+        <li>Persönliche Kennungen wie Name, E-Mail-Adresse, Telefonnummer, Geburtsdatum</li>
+        <li>Standortdaten (GPS)</li>
+        <li>Kontakte, Anrufliste, Fotos/Medien</li>
+      </ul>
+
+      <h3>1.2 Daten, die nur auf deinem Gerät gespeichert werden (von uns nie übertragen)</h3>
+      <table>
+        <thead><tr><th>Datenart</th><th>Zweck</th><th>Speicherort</th></tr></thead>
+        <tbody>
+          <tr><td>Spielstatistik (gelöste Rätsel, Zeiten, Serien)</td><td>Anzeige deines Spielverlaufs</td><td>App-Speicher auf dem Gerät</td></tr>
+          <tr><td>Laufendes Spiel</td><td>Weiterspielen</td><td>App-Speicher auf dem Gerät</td></tr>
+          <tr><td>Hinweis-Guthaben, Erfolge</td><td>Spielfortschritt</td><td>App-Speicher auf dem Gerät</td></tr>
+          <tr><td>Einstellungen (Design, Sprache, Vibration, Schriftgröße)</td><td>App-Konfiguration</td><td>App-Speicher auf dem Gerät</td></tr>
+        </tbody>
+      </table>
+
+      <h3>1.3 Von SDKs Dritter erfasste Informationen</h3>
+      <table>
+        <thead><tr><th>Dienst</th><th>Erfasste Daten</th><th>Zweck</th></tr></thead>
+        <tbody>
+          <tr><td>Google AdMob</td><td>Werbe-ID (AAID / IDFA), IP-Adresse, Geräteinformationen, Daten zur Interaktion mit Anzeigen</td><td>Auslieferung und Messung von Werbung</td></tr>
+          <tr><td>Firebase Crashlytics (Google)</td><td>Absturzprotokolle, Stacktraces, Gerätezustand, App-Version, anonyme Installations-ID</td><td>Verbesserung der App-Stabilität</td></tr>
+          <tr><td>Firebase Analytics (Google)</td><td>Nutzungsereignisse der App (Bildschirmaufrufe, Spielfortschritt usw.), Geräteinformationen, anonyme Kennungen</td><td>Nutzungsstatistik und Verbesserung des Dienstes</td></tr>
+        </tbody>
+      </table>
+
+      <h2>2. App-Berechtigungen</h2>
+      <table>
+        <thead><tr><th>Berechtigung</th><th>Zweck</th></tr></thead>
+        <tbody>
+          <tr><td>Internet (INTERNET)</td><td>Werbung laden, Absturzberichte senden</td></tr>
+          <tr><td>Netzwerkstatus (ACCESS_NETWORK_STATE)</td><td>Verbindung für Werbung prüfen</td></tr>
+          <tr><td>Werbe-ID (com.google.android.gms.permission.AD_ID)</td><td>Zugriff auf die Werbe-ID (personalisierte Werbung)</td></tr>
+          <tr><td>Mitteilungen (iOS-Mitteilungsberechtigung / Android POST_NOTIFICATIONS)</td><td>Tägliche Erinnerung (wird auf dem Gerät geplant; nichts wird an unsere Server gesendet)</td></tr>
+          <tr><td>App-Tracking (iOS ATT)</td><td>Personalisierte Werbung und Werbemessung, wenn du Tracking erlaubst (nutzt die Werbe-ID)</td></tr>
+        </tbody>
+      </table>
+
+      <h2>3. Wie wir Informationen verwenden</h2>
+      <ol>
+        <li><strong>Spielfunktionen:</strong> Sudoku-Rätsel spielen, Statistik, Tagesrätsel</li>
+        <li><strong>Kostenloser Dienst:</strong> Auslieferung von Werbung (Banner / Interstitial / mit Belohnung)</li>
+        <li><strong>Stabilität:</strong> Auswertung von Absturz- und Fehlerdiagnosen</li>
+        <li><strong>Deine Statistik:</strong> Darstellung deines eigenen Spielfortschritts und deiner Leistung</li>
+      </ol>
+
+      <h2>4. Dienste Dritter &amp; Weitergabe</h2>
+      <p>Wir verkaufen deine personenbezogenen Daten nicht und geben sie nicht zu Marketingzwecken an Dritte weiter. Die App nutzt die folgenden Dienste Dritter; für deren Umgang mit Daten gelten deren eigene Richtlinien.</p>
+      <ul>
+        <li>Google AdMob — <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></li>
+        <li>Google Ads (Personalisierung verwalten) — <a href="https://policies.google.com/technologies/ads" target="_blank">policies.google.com/technologies/ads</a></li>
+        <li>Firebase Crashlytics · Analytics — <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></li>
+      </ul>
+
+      <h2>5. Werbung &amp; Einwilligung (DSGVO/UMP)</h2>
+      <ul>
+        <li>Nutzern im Europäischen Wirtschaftsraum (EWR), im Vereinigten Königreich und in der Schweiz wird beim ersten Start ein Einwilligungsformular der Google UMP (User Messaging Platform) angezeigt. Dort kannst du wählen, ob du personalisierter oder nicht personalisierter Werbung zustimmst.</li>
+        <li>Um personalisierte Werbung abzulehnen, aktiviere „Personalisierte Werbung deaktivieren“ oder setze deine Werbe-ID zurück bzw. lösche sie unter <strong>[Android] Geräteeinstellungen &gt; Google &gt; Anzeigen / [iOS] Einstellungen &gt; Datenschutz &amp; Sicherheit &gt; Tracking</strong>.</li>
+        <li>Unter iOS wirst du nach dem ersten Start gefragt, ob du Tracking erlaubst. Wenn du es erlaubst, wird deine Werbe-ID (IDFA) für personalisierte Werbung und Werbemessung verwendet; lehnst du ab, wird sie nicht für personalisierte Werbung verwendet. Du kannst das jederzeit unter Einstellungen &gt; Datenschutz &amp; Sicherheit &gt; Tracking ändern.</li>
+      </ul>
+
+      <h2>6. Speicherdauer und Löschung</h2>
+      <ul>
+        <li><strong>Daten auf dem Gerät:</strong> Wenn du die App deinstallierst, werden die auf deinem Gerät gespeicherten Spieldaten und Einstellungen gelöscht. Ist jedoch die Gerätesicherung aktiviert (Google-Konto-Sicherung unter Android, iCloud- oder Computer-Backup unter iOS), sind deine Spieldaten, dein Hinweis-Guthaben und deine Einstellungen in dieser Sicherung enthalten und können wiederhergestellt werden, wenn du zu einem neuen Gerät wechselst oder die App neu installierst. Diese Sicherung wird von Google bzw. Apple in deinem Konto aufbewahrt; wir haben keinen Zugriff darauf, und du kannst sie in deinen Geräteeinstellungen ausschalten oder löschen. Außerdem kannst du deinen Spielverlauf in den App-Einstellungen mit „Spielverlauf zurücksetzen“ löschen.</li>
+        <li><strong>Daten bei AdMob/Firebase (Crashlytics · Analytics):</strong> Werden gemäß den Aufbewahrungsrichtlinien von Google verarbeitet und gespeichert.</li>
+      </ul>
+
+      <h2>7. Datenschutz für Kinder</h2>
+      <p>Diese App richtet sich nicht in erster Linie an Kinder unter 13 Jahren (in manchen Regionen unter 16 Jahren) und enthält Werbung. Wenn Kinder die App nutzen, wird die Begleitung durch Eltern empfohlen.</p>
+
+      <h2>8. Sicherheit</h2>
+      <ul>
+        <li>Daten auf dem Gerät liegen im privaten Speicher der App (für andere Apps nicht zugänglich)</li>
+        <li>Werbe- und Absturzdaten werden per HTTPS verschlüsselt übertragen</li>
+        <li>Wir speichern keine personenbezogenen Daten auf eigenen Servern</li>
+      </ul>
+
+      <h2>9. Änderungen dieser Erklärung</h2>
+      <p>Ändert sich diese Erklärung, informieren wir auf dieser Seite oder über ein App-Update darüber. Wesentliche Änderungen (z. B. die Aufnahme eines neuen SDK eines Drittanbieters) kündigen wir 7 Tage vor ihrem Inkrafttreten an.</p>
+
+      <h2>10. Kontakt</h2>
+      <div class="contact-box">
+        <p><strong>Entwickler:</strong> RedMoon Studio</p>
+        <p><strong>E-Mail:</strong> teamstar13000@gmail.com</p>
+        <p><strong>Antwortzeit:</strong> Innerhalb von 3 Werktagen</p>
+      </div>
+    </div>
+
+    <!-- ==================== Português (Brasil) ==================== -->
+    <div id="section-ptbr" class="section-ptbr">
+      <h1>Política de Privacidade</h1>
+      <p class="subtitle">Sudoku Diário (Daily Sudoku) | Data de vigência: 17 de dezembro de 2026 | Versão 1.3 (explicação sobre o backup do aparelho e a opção de zerar registros)</p>
+
+      <p>A RedMoon Studio ("Empresa", "nós") opera o aplicativo móvel Sudoku Diário (Daily Sudoku). Esta Política de Privacidade explica como as informações são tratadas quando você usa nosso app.</p>
+
+      <div class="info-box">
+        <strong>Resumo em uma linha:</strong> O Sudoku Diário não exige conta e nós não coletamos diretamente informações pessoais. No entanto, para oferecer o app gratuitamente, usamos o <strong>Google AdMob (anúncios)</strong>, o <strong>Firebase Crashlytics (diagnóstico de falhas)</strong> e o <strong>Firebase Analytics (estatísticas anônimas de uso)</strong>, que podem coletar identificadores de publicidade e informações do aparelho, de diagnóstico e de uso. Seus dados de jogo e suas configurações ficam armazenados somente no seu aparelho.
+      </div>
+
+      <h2>1. Informações coletadas</h2>
+
+      <h3>1.1 Informações que NÃO coletamos diretamente</h3>
+      <ul>
+        <li>Identificadores pessoais, como nome, e-mail, número de telefone e data de nascimento</li>
+        <li>Dados de localização (GPS)</li>
+        <li>Contatos, histórico de chamadas, fotos/mídia</li>
+      </ul>
+
+      <h3>1.2 Dados armazenados somente no seu aparelho (nunca enviados por nós)</h3>
+      <table>
+        <thead><tr><th>Tipo de dado</th><th>Finalidade</th><th>Armazenamento</th></tr></thead>
+        <tbody>
+          <tr><td>Estatísticas de jogo (conclusões, tempo, sequências)</td><td>Mostrar o histórico de jogo</td><td>Armazenamento do app no aparelho</td></tr>
+          <tr><td>Jogo em andamento</td><td>Continuar jogando</td><td>Armazenamento do app no aparelho</td></tr>
+          <tr><td>Saldo de dicas, conquistas</td><td>Progresso no jogo</td><td>Armazenamento do app no aparelho</td></tr>
+          <tr><td>Configurações (tema, idioma, resposta tátil, tamanho da fonte)</td><td>Configuração do app</td><td>Armazenamento do app no aparelho</td></tr>
+        </tbody>
+      </table>
+
+      <h3>1.3 Informações coletadas por SDKs de terceiros</h3>
+      <table>
+        <thead><tr><th>Serviço</th><th>Dados coletados</th><th>Finalidade</th></tr></thead>
+        <tbody>
+          <tr><td>Google AdMob</td><td>ID de publicidade (AAID / IDFA), endereço IP, informações do aparelho, dados de interação com anúncios</td><td>Exibição e medição de anúncios</td></tr>
+          <tr><td>Firebase Crashlytics (Google)</td><td>Registros de falhas, rastreamentos de pilha, estado do aparelho, versão do app, ID de instalação anônimo</td><td>Melhoria da estabilidade do app</td></tr>
+          <tr><td>Firebase Analytics (Google)</td><td>Eventos de uso do app (telas visualizadas, progresso no jogo etc.), informações do aparelho, identificadores anônimos</td><td>Estatísticas de uso e melhoria do serviço</td></tr>
+        </tbody>
+      </table>
+
+      <h2>2. Permissões do app</h2>
+      <table>
+        <thead><tr><th>Permissão</th><th>Finalidade</th></tr></thead>
+        <tbody>
+          <tr><td>Internet (INTERNET)</td><td>Carregar anúncios, enviar relatórios de falhas</td></tr>
+          <tr><td>Estado da rede (ACCESS_NETWORK_STATE)</td><td>Verificar a conexão para os anúncios</td></tr>
+          <tr><td>ID de publicidade (com.google.android.gms.permission.AD_ID)</td><td>Acessar o identificador de publicidade (anúncios personalizados)</td></tr>
+          <tr><td>Notificações (permissão de notificações do iOS / POST_NOTIFICATIONS do Android)</td><td>Alertas do lembrete diário (agendados no aparelho; nada é enviado aos nossos servidores)</td></tr>
+          <tr><td>Rastreamento de apps (ATT do iOS)</td><td>Anúncios personalizados e medição de anúncios, se você permitir o rastreamento (usa o identificador de publicidade)</td></tr>
+        </tbody>
+      </table>
+
+      <h2>3. Como usamos as informações</h2>
+      <ol>
+        <li><strong>Recursos do jogo:</strong> jogar os quebra-cabeças de Sudoku, estatísticas, desafios diários</li>
+        <li><strong>Serviço gratuito:</strong> exibição de anúncios (banner / intersticial / com recompensa)</li>
+        <li><strong>Estabilidade:</strong> análise de diagnósticos de falhas e erros</li>
+        <li><strong>Suas estatísticas:</strong> visualização do seu próprio progresso e desempenho no jogo</li>
+      </ol>
+
+      <h2>4. Serviços de terceiros e compartilhamento</h2>
+      <p>Não vendemos suas informações pessoais nem as compartilhamos com terceiros para fins de marketing. O app usa os seguintes serviços de terceiros; o tratamento de dados feito por eles é regido pelas políticas de cada um.</p>
+      <ul>
+        <li>Google AdMob — <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></li>
+        <li>Google Ads (gerenciar a personalização) — <a href="https://policies.google.com/technologies/ads" target="_blank">policies.google.com/technologies/ads</a></li>
+        <li>Firebase Crashlytics · Analytics — <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></li>
+      </ul>
+
+      <h2>5. Publicidade e consentimento (GDPR/UMP)</h2>
+      <ul>
+        <li>Usuários do Espaço Econômico Europeu (EEE), do Reino Unido e da Suíça veem, na primeira abertura, um formulário de consentimento do Google UMP (User Messaging Platform), no qual podem escolher consentir com anúncios personalizados ou não personalizados.</li>
+        <li>Para desativar os anúncios personalizados, ative "Desativar personalização de anúncios" ou redefina/exclua seu ID de publicidade em <strong>[Android] Configurações do aparelho &gt; Google &gt; Anúncios / [iOS] Ajustes &gt; Privacidade e Segurança &gt; Rastreamento</strong>.</li>
+        <li>No iOS, depois da primeira abertura, o app pergunta se você permite o rastreamento. Se permitir, seu identificador de publicidade (IDFA) é usado para anúncios personalizados e medição de anúncios; se recusar, ele não é usado para anúncios personalizados. Você pode mudar isso a qualquer momento em Ajustes &gt; Privacidade e Segurança &gt; Rastreamento.</li>
+      </ul>
+
+      <h2>6. Retenção e exclusão de dados</h2>
+      <ul>
+        <li><strong>Dados no aparelho:</strong> desinstalar o app apaga os dados de jogo e as configurações armazenados no seu aparelho. No entanto, se o backup do aparelho estiver ativado (backup da Conta do Google no Android, backup do iCloud ou do computador no iOS), seus registros de jogo, saldo de dicas e configurações entram nesse backup e podem ser restaurados quando você trocar de aparelho ou reinstalar o app. Esse backup fica guardado na sua conta pelo Google ou pela Apple; nós não temos acesso a ele, e você pode desativá-lo ou excluí-lo nas configurações do aparelho. Você também pode apagar seus registros de jogo com "Zerar registros", nas configurações do app.</li>
+        <li><strong>Dados do AdMob/Firebase (Crashlytics · Analytics):</strong> tratados e retidos de acordo com as políticas de retenção de dados do Google.</li>
+      </ul>
+
+      <h2>7. Privacidade de crianças</h2>
+      <p>Este app não é voltado principalmente para crianças menores de 13 anos (ou de 16 anos em algumas regiões) e contém publicidade. Recomenda-se a orientação dos pais ou responsáveis se crianças usarem o app.</p>
+
+      <h2>8. Segurança</h2>
+      <ul>
+        <li>Os dados no aparelho ficam no armazenamento privado do app (inacessível a outros apps)</li>
+        <li>As transmissões de dados de anúncios e de falhas são criptografadas via HTTPS</li>
+        <li>Não armazenamos informações pessoais em servidores próprios</li>
+      </ul>
+
+      <h2>9. Alterações nesta política</h2>
+      <p>Se esta Política mudar, as alterações serão comunicadas nesta página ou por meio de uma atualização do app. Mudanças relevantes (por exemplo, a inclusão de um novo SDK de terceiros) serão anunciadas 7 dias antes de entrarem em vigor.</p>
+
+      <h2>10. Fale conosco</h2>
+      <div class="contact-box">
+        <p><strong>Desenvolvedor:</strong> RedMoon Studio</p>
+        <p><strong>E-mail:</strong> teamstar13000@gmail.com</p>
+        <p><strong>Prazo de resposta:</strong> até 3 dias úteis</p>
+      </div>
+    </div>
+
+    <!-- ==================== ไทย ==================== -->
+    <div id="section-th" class="section-th">
+      <h1>นโยบายความเป็นส่วนตัว</h1>
+      <p class="subtitle">Daily Sudoku (ซูโดกุรายวัน) | วันที่มีผลบังคับใช้: 17 ธันวาคม 2026 | เวอร์ชัน 1.3 (เพิ่มคำอธิบายเรื่องการสำรองข้อมูลของอุปกรณ์และการรีเซ็ตบันทึก)</p>
+
+      <p>RedMoon Studio ("บริษัท", "เรา") เป็นผู้ให้บริการแอปพลิเคชันมือถือ Daily Sudoku นโยบายความเป็นส่วนตัวนี้อธิบายวิธีจัดการข้อมูลเมื่อคุณใช้แอปของเรา</p>
+
+      <div class="info-box">
+        <strong>สรุปสั้น ๆ:</strong> Daily Sudoku ไม่ต้องสร้างบัญชี และเราไม่ได้เก็บข้อมูลส่วนบุคคลโดยตรง อย่างไรก็ตาม เพื่อให้บริการแอปได้ฟรี เราใช้ <strong>Google AdMob (โฆษณา)</strong>, <strong>Firebase Crashlytics (วิเคราะห์การขัดข้องของแอป)</strong> และ <strong>Firebase Analytics (สถิติการใช้งานแบบไม่ระบุตัวตน)</strong> ซึ่งอาจเก็บรหัสโฆษณาและข้อมูลอุปกรณ์/การวินิจฉัย/การใช้งาน ข้อมูลเกมและการตั้งค่าของคุณจะถูกเก็บไว้ในอุปกรณ์ของคุณเท่านั้น
+      </div>
+
+      <h2>1. ข้อมูลที่เก็บรวบรวม</h2>
+
+      <h3>1.1 ข้อมูลที่เราไม่ได้เก็บโดยตรง</h3>
+      <ul>
+        <li>ข้อมูลระบุตัวตน เช่น ชื่อ อีเมล หมายเลขโทรศัพท์ วันเกิด</li>
+        <li>ข้อมูลตำแหน่ง (GPS)</li>
+        <li>รายชื่อติดต่อ ประวัติการโทร รูปภาพ/สื่อ</li>
+      </ul>
+
+      <h3>1.2 ข้อมูลที่เก็บไว้ในอุปกรณ์ของคุณเท่านั้น (เราไม่ได้ส่งออกไป)</h3>
+      <table>
+        <thead><tr><th>ประเภทข้อมูล</th><th>วัตถุประสงค์</th><th>ที่จัดเก็บ</th></tr></thead>
+        <tbody>
+          <tr><td>สถิติเกม (จำนวนที่ไขจบ เวลา สถิติต่อเนื่อง)</td><td>แสดงประวัติการเล่น</td><td>พื้นที่จัดเก็บของแอปในอุปกรณ์</td></tr>
+          <tr><td>เกมที่เล่นค้างอยู่</td><td>เล่นต่อ</td><td>พื้นที่จัดเก็บของแอปในอุปกรณ์</td></tr>
+          <tr><td>จำนวนคำใบ้คงเหลือ ความสำเร็จ</td><td>ความคืบหน้าในเกม</td><td>พื้นที่จัดเก็บของแอปในอุปกรณ์</td></tr>
+          <tr><td>การตั้งค่า (ธีม ภาษา การสั่น ขนาดตัวอักษร)</td><td>การกำหนดค่าแอป</td><td>พื้นที่จัดเก็บของแอปในอุปกรณ์</td></tr>
+        </tbody>
+      </table>
+
+      <h3>1.3 ข้อมูลที่เก็บโดย SDK ของบุคคลที่สาม</h3>
+      <table>
+        <thead><tr><th>บริการ</th><th>ข้อมูลที่เก็บ</th><th>วัตถุประสงค์</th></tr></thead>
+        <tbody>
+          <tr><td>Google AdMob</td><td>รหัสโฆษณา (AAID / IDFA) ที่อยู่ IP ข้อมูลอุปกรณ์ ข้อมูลการโต้ตอบกับโฆษณา</td><td>การแสดงและวัดผลโฆษณา</td></tr>
+          <tr><td>Firebase Crashlytics (Google)</td><td>บันทึกการขัดข้อง สแตกเทรซ สถานะอุปกรณ์ เวอร์ชันแอป รหัสการติดตั้งแบบไม่ระบุตัวตน</td><td>ปรับปรุงความเสถียรของแอป</td></tr>
+          <tr><td>Firebase Analytics (Google)</td><td>เหตุการณ์การใช้งานแอป (การดูหน้าจอ ความคืบหน้าในเกม ฯลฯ) ข้อมูลอุปกรณ์ ตัวระบุแบบไม่ระบุตัวตน</td><td>สถิติการใช้งานและการปรับปรุงบริการ</td></tr>
+        </tbody>
+      </table>
+
+      <h2>2. สิทธิ์ของแอป</h2>
+      <table>
+        <thead><tr><th>สิทธิ์</th><th>วัตถุประสงค์</th></tr></thead>
+        <tbody>
+          <tr><td>อินเทอร์เน็ต (INTERNET)</td><td>โหลดโฆษณา ส่งรายงานการขัดข้อง</td></tr>
+          <tr><td>สถานะเครือข่าย (ACCESS_NETWORK_STATE)</td><td>ตรวจสอบการเชื่อมต่อสำหรับโฆษณา</td></tr>
+          <tr><td>รหัสโฆษณา (com.google.android.gms.permission.AD_ID)</td><td>เข้าถึงรหัสโฆษณา (โฆษณาที่ปรับตามบุคคล)</td></tr>
+          <tr><td>การแจ้งเตือน (สิทธิ์การแจ้งเตือนของ iOS / Android POST_NOTIFICATIONS)</td><td>การแจ้งเตือนรายวัน (ตั้งเวลาในอุปกรณ์ ไม่มีการส่งข้อมูลใดไปยังเซิร์ฟเวอร์ของเรา)</td></tr>
+          <tr><td>การติดตามแอป (iOS ATT)</td><td>โฆษณาที่ปรับตามบุคคลและการวัดผลโฆษณา หากคุณอนุญาตการติดตาม (ใช้รหัสโฆษณา)</td></tr>
+        </tbody>
+      </table>
+
+      <h2>3. วิธีที่เราใช้ข้อมูล</h2>
+      <ol>
+        <li><strong>ฟีเจอร์ของเกม:</strong> การเล่นปริศนาซูโดกุ สถิติ ชาเลนจ์รายวัน</li>
+        <li><strong>บริการฟรี:</strong> การแสดงโฆษณา (แบนเนอร์ / โฆษณาคั่นระหว่างหน้า / โฆษณาแบบมีรางวัล)</li>
+        <li><strong>ความเสถียร:</strong> การวิเคราะห์ข้อมูลวินิจฉัยการขัดข้องและข้อผิดพลาด</li>
+        <li><strong>สถิติของคุณ:</strong> แสดงความคืบหน้าและผลการเล่นของคุณเองเป็นภาพ</li>
+      </ol>
+
+      <h2>4. บริการของบุคคลที่สามและการแบ่งปันข้อมูล</h2>
+      <p>เราไม่ขายข้อมูลส่วนบุคคลของคุณ และไม่แบ่งปันข้อมูลกับบุคคลที่สามเพื่อการตลาด แอปใช้บริการของบุคคลที่สามต่อไปนี้ ซึ่งการจัดการข้อมูลเป็นไปตามนโยบายของแต่ละบริการ</p>
+      <ul>
+        <li>Google AdMob — <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></li>
+        <li>Google Ads (จัดการการปรับโฆษณาตามบุคคล) — <a href="https://policies.google.com/technologies/ads" target="_blank">policies.google.com/technologies/ads</a></li>
+        <li>Firebase Crashlytics · Analytics — <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></li>
+      </ul>
+
+      <h2>5. โฆษณาและความยินยอม (GDPR/UMP)</h2>
+      <ul>
+        <li>ผู้ใช้ในเขตเศรษฐกิจยุโรป (EEA) สหราชอาณาจักร และสวิตเซอร์แลนด์ จะเห็นแบบฟอร์มขอความยินยอมของ Google UMP (User Messaging Platform) เมื่อเปิดแอปครั้งแรก ซึ่งสามารถเลือกยินยอมรับโฆษณาที่ปรับตามบุคคลหรือไม่ปรับตามบุคคลได้</li>
+        <li>หากไม่ต้องการโฆษณาที่ปรับตามบุคคล ให้เปิด "เลือกไม่รับการปรับโฆษณาตามโปรไฟล์ของคุณ" หรือรีเซ็ต/ลบรหัสโฆษณาที่ <strong>[Android] การตั้งค่าอุปกรณ์ &gt; Google &gt; โฆษณา / [iOS] การตั้งค่า &gt; ความเป็นส่วนตัวและความปลอดภัย &gt; การติดตาม</strong></li>
+        <li>บน iOS แอปจะถามว่าคุณอนุญาตการติดตามหรือไม่หลังจากเปิดแอปครั้งแรก หากอนุญาต รหัสโฆษณา (IDFA) ของคุณจะถูกใช้สำหรับโฆษณาที่ปรับตามบุคคลและการวัดผลโฆษณา หากปฏิเสธ จะไม่ถูกใช้สำหรับโฆษณาที่ปรับตามบุคคล คุณเปลี่ยนการตั้งค่านี้ได้ทุกเมื่อที่ การตั้งค่า &gt; ความเป็นส่วนตัวและความปลอดภัย &gt; การติดตาม</li>
+      </ul>
+
+      <h2>6. การเก็บรักษาและการลบข้อมูล</h2>
+      <ul>
+        <li><strong>ข้อมูลในอุปกรณ์:</strong> การถอนการติดตั้งแอปจะลบข้อมูลเกมและการตั้งค่าที่เก็บไว้ในอุปกรณ์ของคุณ อย่างไรก็ตาม หากเปิดการสำรองข้อมูลของอุปกรณ์ไว้ (การสำรองข้อมูลบัญชี Google บน Android, iCloud หรือการสำรองข้อมูลในคอมพิวเตอร์บน iOS) บันทึกเกม จำนวนคำใบ้คงเหลือ และการตั้งค่าของคุณจะรวมอยู่ในข้อมูลสำรองนั้น และอาจถูกกู้คืนเมื่อคุณย้ายไปใช้อุปกรณ์ใหม่หรือติดตั้งแอปใหม่ ข้อมูลสำรองนี้ถูกเก็บไว้ในบัญชีของคุณโดย Google หรือ Apple เราไม่สามารถเข้าถึงได้ และคุณสามารถปิดหรือลบข้อมูลสำรองได้ในการตั้งค่าอุปกรณ์ นอกจากนี้ คุณยังล้างบันทึกเกมได้ด้วย "รีเซ็ตบันทึก" ในการตั้งค่าของแอป</li>
+        <li><strong>ข้อมูล AdMob/Firebase (Crashlytics · Analytics):</strong> ประมวลผลและเก็บรักษาตามนโยบายการเก็บรักษาข้อมูลของ Google</li>
+      </ul>
+
+      <h2>7. ความเป็นส่วนตัวของเด็ก</h2>
+      <p>แอปนี้ไม่ได้มุ่งเป้าหมายหลักไปที่เด็กอายุต่ำกว่า 13 ปี (หรือ 16 ปีในบางภูมิภาค) และมีโฆษณา หากเด็กใช้งานแอป แนะนำให้อยู่ในการดูแลของผู้ปกครอง</p>
+
+      <h2>8. ความปลอดภัย</h2>
+      <ul>
+        <li>ข้อมูลในอุปกรณ์ถูกเก็บไว้ในพื้นที่ส่วนตัวของแอป (แอปอื่นเข้าถึงไม่ได้)</li>
+        <li>การส่งข้อมูลโฆษณาและข้อมูลการขัดข้องถูกเข้ารหัสผ่าน HTTPS</li>
+        <li>เราไม่เก็บข้อมูลส่วนบุคคลไว้ในเซิร์ฟเวอร์ของเราเอง</li>
+      </ul>
+
+      <h2>9. การเปลี่ยนแปลงนโยบายนี้</h2>
+      <p>หากนโยบายนี้มีการเปลี่ยนแปลง เราจะแจ้งให้ทราบในหน้านี้หรือผ่านการอัปเดตแอป การเปลี่ยนแปลงที่สำคัญ (เช่น การเพิ่ม SDK ของบุคคลที่สามรายใหม่) จะประกาศล่วงหน้า 7 วันก่อนมีผลบังคับใช้</p>
+
+      <h2>10. ติดต่อเรา</h2>
+      <div class="contact-box">
+        <p><strong>ผู้พัฒนา:</strong> RedMoon Studio</p>
+        <p><strong>อีเมล:</strong> teamstar13000@gmail.com</p>
+        <p><strong>ระยะเวลาตอบกลับ:</strong> ภายใน 3 วันทำการ</p>
+      </div>
+    </div>
+
     <!-- ==================== 简体中文 ==================== -->
     <div id="section-zhhans" class="section-zhhans">
       <h1>隐私政策</h1>
@@ -764,7 +1180,7 @@
 
   <script>
     function toggleLang(lang) {
-      const sections = ['ko', 'en', 'ja', 'es', 'zhhans', 'zhhant'];
+      const sections = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'ptbr', 'th', 'zhhans', 'zhhant'];
       sections.forEach(l => {
         const sec = document.getElementById('section-' + l);
         const btn = document.getElementById('btn-' + l);
@@ -783,7 +1199,7 @@
     (function() {
       const params = new URLSearchParams(window.location.search);
       const urlLang = params.get('lang');
-      const valid = ['ko', 'en', 'ja', 'es', 'zhhans', 'zhhant'];
+      const valid = ['ko', 'en', 'ja', 'es', 'fr', 'de', 'ptbr', 'th', 'zhhans', 'zhhant'];
       if (urlLang && valid.includes(urlLang)) {
         toggleLang(urlLang);
         return;
@@ -791,6 +1207,10 @@
       const bl = (navigator.language || 'ko').toLowerCase();
       if (bl.startsWith('ja')) toggleLang('ja');
       else if (bl.startsWith('es')) toggleLang('es');
+      else if (bl.startsWith('fr')) toggleLang('fr');
+      else if (bl.startsWith('de')) toggleLang('de');
+      else if (bl.startsWith('pt')) toggleLang('ptbr');
+      else if (bl.startsWith('th')) toggleLang('th');
       else if (bl.startsWith('zh')) {
         // 번체: zh-tw, zh-hk, zh-mo, zh-hant
         if (bl.includes('tw') || bl.includes('hk') || bl.includes('mo') || bl.includes('hant')) toggleLang('zhhant');
