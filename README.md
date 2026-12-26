@@ -1,4 +1,4 @@
-# MoaDoku & Sudoku — Privacy Policy
+# MoaDoku — Privacy Policy
 
 RedMoon Studio · com.redmoon.sudoku
 
